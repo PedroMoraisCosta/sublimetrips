@@ -1386,3 +1386,20 @@ body.menu-open {
 		transform: none;
 	}
 }
+
+/* ---------- PÁGINAS LEGAIS (privacidade, cancelamento) ---------- */
+.legal,
+.legal p,
+.legal li {
+	color: var(--white);
+}
+.legal .eyebrow {
+	margin-bottom: 32px;
+}
+.legal p,
+.legal ul {
+	margin-bottom: 24px;
+}
+.legal ul li + li {
+	margin-top: 8px;
+}
