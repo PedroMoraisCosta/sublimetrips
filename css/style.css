@@ -237,7 +237,6 @@ h4 {
 	height: 56px;
 	width: auto;
 	object-fit: contain;
-	background: var(--white);
 	border-radius: var(--radius-sm);
 	padding: 3px;
 }
@@ -471,8 +470,7 @@ h4 {
 .hero {
 	position: relative;
 	color: var(--white);
-	background: url("../assets/fundo_header.webp")
-		center/cover no-repeat;
+	background: url("../assets/fundo_header.webp") center/cover no-repeat;
 	padding: 110px 0 120px;
 }
 .hero__overlay {
@@ -1022,7 +1020,6 @@ h4 {
 }
 .footer__logo {
 	display: inline-block;
-	background: var(--white);
 	border-radius: var(--radius-sm);
 	padding: 6px;
 }
